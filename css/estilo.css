@@ -1,0 +1,40 @@
+body {
+    font-family: 'Arial', sans-serif; /* Una fuente limpia y moderna */
+    line-height: 1.6;
+    background-color: #ff0080; /* Fondo oscuro (casi negro) */
+    color: #f4f4f4; /* Texto principal claro (casi blanco) */
+    margin: 0;
+}
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse; /* Bordes de celda unidos, aspecto limpio */
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #555; /* Bordes grises oscuros */
+    text-align: left;
+}
+.centrada {
+    display: block; /* Transforma la imagen en un elemento de bloque */
+    margin: 0 auto;  /* Establece márgenes automáticos para centrarla */
+}
+.separador {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+* {
+    /* Esto hace que el padding y el borde no añadan ancho extra a las cajas */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- ESTRUCTURA SEMÁNTICA (LAYOUT) --- */
+/* Centramos todo el contenido en un ancho máximo */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto; /* Centrado automático */
+}
